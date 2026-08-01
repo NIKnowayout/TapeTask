@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/Tape.dir/src/main.cpp.o CMakeFiles/Tape.dir/src/SortTape.cpp.o CMakeFiles/Tape.dir/src/tape.cpp.o -o Tape 

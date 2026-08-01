@@ -1,0 +1,4 @@
+/home/nikita/C++/tasks/tape/build/CMakeFiles/Tape.dir
+/home/nikita/C++/tasks/tape/build/CMakeFiles/tests.dir
+/home/nikita/C++/tasks/tape/build/CMakeFiles/edit_cache.dir
+/home/nikita/C++/tasks/tape/build/CMakeFiles/rebuild_cache.dir
